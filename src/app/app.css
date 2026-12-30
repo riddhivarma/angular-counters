@@ -1,0 +1,96 @@
+#heading{
+    color:rgb(31, 22, 201);
+    text-align:center;
+    font-size:80px;
+    background-color: pink;
+} 
+span{
+    margin: 0 10px; 
+    font-weight: bold;
+}
+.btn-plus,
+.btn-minus {
+  width: 36px;
+  height: 36px;
+  font-size: 18px;
+  font-weight: bold;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: opacity 0.2s, transform 0.1s;
+}
+
+.btn-plus {
+  background-color: #16a34a; /* green */
+}
+
+.btn-minus {
+  background-color: #dc2626; /* red */
+}
+
+.btn-plus:hover,
+.btn-minus:hover {
+  opacity: 0.85;
+}
+
+.btn-plus:active,
+.btn-minus:active {
+  transform: scale(0.95);
+}
+.counters-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    flex-wrap: wrap; /* stacks neatly if the screen gets narrow */
+    margin-top: 30px;
+  }
+  
+  .counter-box {
+    text-align: center;
+    padding: 20px 30px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    min-width: 260px;
+  }
+  
+  .subtitle {
+    margin-top: -10px;
+    color: #555;
+  }
+  
+  .controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-top: 15px;
+  }
+  
+  .count-value {
+    font-size: 22px;
+    font-weight: bold;
+    min-width: 30px;
+  }
+  .btn-reset {
+    height: 36px;
+    padding: 0 14px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #374151;
+    background-color: #e5e7eb;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+    margin-top: 14px;
+  }
+  
+  .btn-reset:hover {
+    background-color: #d1d5db;
+  }
+  
+  .btn-reset:active {
+    transform: scale(0.95);
+  }
